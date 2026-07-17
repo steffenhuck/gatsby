@@ -1,0 +1,1264 @@
+<title>The Great Gatsby — The Escapable Canon</title>
+<script data-goatcounter="https://steffenhuck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+  :root{
+    --jacket:#0b1533;      /* Cugat midnight blue */
+    --jacket2:#0a1226;
+    --page:#f3ead0;        /* deluxe cream */
+    --ink:#211f26;
+    --ink-soft:#4a4652;
+    --gold:#9a7b2e;
+    --gold-bright:#c9a84a;
+    --green:#4fd08a;       /* the light */
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(120% 90% at 50% -10%, #16225a 0%, var(--jacket) 42%, var(--jacket2) 100%);
+    background-attachment:fixed;
+    color:var(--page);
+    font-family:Georgia,'Iowan Old Style','Palatino Linotype','Book Antiqua',serif;
+    line-height:1.62;
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:660px;margin:0 auto;padding:6vh 26px 16vh}
+  .deco{
+    font-family:Futura,'Century Gothic','Trebuchet MS','Gill Sans',sans-serif;
+    letter-spacing:.34em;text-transform:uppercase;font-weight:600;
+  }
+
+  /* ---- title page ---- */
+  .title-page{text-align:center;padding-top:4vh}
+  .title-rule{height:2px;background:linear-gradient(90deg,transparent,var(--gold-bright),transparent);margin:26px auto;max-width:340px}
+  .series{font-size:11px;color:var(--gold-bright);opacity:.85}
+  .maintitle{
+    font-family:Futura,'Century Gothic','Trebuchet MS',sans-serif;
+    text-transform:uppercase;letter-spacing:.2em;font-weight:700;
+    font-size:clamp(30px,7vw,52px);line-height:1.04;margin:18px 0 6px;
+    color:var(--page);text-shadow:0 1px 0 #000;
+  }
+  .maintitle .the{display:block;font-size:.5em;letter-spacing:.5em;color:var(--gold-bright);margin-bottom:.35em}
+  .after{font-style:italic;font-size:15px;color:var(--page);opacity:.9;margin-top:4px}
+  .credit{font-size:13px;color:var(--ink-soft);color:#b9c2e0;margin-top:2px}
+  .preface{
+    text-align:left;max-width:520px;margin:34px auto 0;font-size:15.5px;
+    color:#dfe4f4;font-style:italic;line-height:1.7;
+  }
+  .preface p{margin:0 0 14px}
+  .greenlight{color:var(--green);text-shadow:0 0 10px rgba(79,208,138,.85),0 0 22px rgba(79,208,138,.4)}
+  .begin{
+    display:inline-block;margin-top:26px;cursor:pointer;
+    font-family:Futura,'Century Gothic','Trebuchet MS',sans-serif;
+    text-transform:uppercase;letter-spacing:.3em;font-size:13px;font-weight:600;
+    color:var(--jacket);background:var(--gold-bright);
+    padding:13px 30px;border:0;border-radius:1px;
+    box-shadow:0 0 0 1px var(--gold), 0 8px 26px rgba(0,0,0,.4);
+  }
+  .begin:hover{background:#e3c96a}
+
+  /* ---- reading page ---- */
+  .page{
+    background:linear-gradient(180deg,#f6efda,#efe6cd);
+    color:var(--ink);
+    border-radius:2px;
+    padding:40px 44px 34px;
+    box-shadow:0 20px 60px rgba(0,0,0,.45), inset 0 0 0 1px rgba(154,123,46,.25);
+    position:relative;
+  }
+  .page:before{
+    content:"";position:absolute;left:0;top:0;right:0;height:5px;
+    background:linear-gradient(90deg,var(--gold),var(--gold-bright),var(--gold));
+    border-radius:2px 2px 0 0;opacity:.9;
+  }
+  .dateline{
+    font-family:Futura,'Century Gothic','Trebuchet MS',sans-serif;
+    text-transform:uppercase;letter-spacing:.26em;font-size:11px;font-weight:600;
+    color:var(--gold);display:flex;align-items:center;gap:12px;margin-bottom:22px;
+  }
+  .dateline:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(154,123,46,.6),transparent)}
+  .prose{font-size:17px;line-height:1.66}
+  .prose p{margin:0 0 16px}
+  .prose em{font-style:italic}
+  .prose .q{font-style:italic;color:#3a2f18}
+  .choices{margin-top:26px;border-top:1px solid rgba(154,123,46,.3);padding-top:12px}
+  .choice{
+    display:block;width:100%;text-align:left;cursor:pointer;
+    background:transparent;border:0;border-bottom:1px solid rgba(33,31,38,.10);
+    color:var(--ink);font-family:inherit;font-size:16px;line-height:1.45;
+    padding:14px 30px 14px 4px;position:relative;transition:color .15s,background .15s;
+  }
+  .choice:last-child{border-bottom:0}
+  .choice:before{
+    content:"—";color:var(--gold);position:absolute;left:4px;top:14px;opacity:0;transition:opacity .15s;
+  }
+  .choice span.lbl{display:block;padding-left:0;transition:padding .15s}
+  .choice:hover{color:#000;background:rgba(201,168,74,.12)}
+  .choice:hover:before{opacity:1}
+  .choice:hover span.lbl{padding-left:22px}
+
+  /* ---- endgame: agency dies, prose lengthens ---- */
+  .endgame .page{padding:52px 40px 40px;background:linear-gradient(180deg,#f7f1de,#f1e8cf)}
+  .endgame .prose{font-size:17.5px;line-height:1.82}
+  .endgame .prose p{margin:0 0 20px}
+  .bare{margin-top:30px;text-align:center;border:0;padding-top:8px}
+  .bare .choice{
+    text-align:center;border:0;color:var(--ink-soft);color:#7a7364;font-style:italic;
+    font-size:15px;letter-spacing:.02em;
+  }
+  .bare .choice:before{content:""}
+  .bare .choice:hover{background:transparent;color:#000}
+  .bare .choice:hover span.lbl{padding-left:0}
+
+  /* ---- FINIS ---- */
+  .finis{text-align:center;padding-top:2vh}
+  .finis .mark{font-family:Futura,'Century Gothic',sans-serif;letter-spacing:.22em;font-size:12px;color:var(--gold-bright)}
+  .finis .ename{
+    font-family:Futura,'Century Gothic','Trebuchet MS',sans-serif;
+    text-transform:uppercase;letter-spacing:.28em;font-weight:700;
+    font-size:clamp(22px,5vw,34px);margin:12px 0 4px;color:var(--page);
+  }
+  .finis .verdict{font-style:italic;font-size:17px;color:var(--gold-bright);margin:14px auto 26px;max-width:520px}
+  .finis .compare{
+    text-align:left;max-width:540px;margin:0 auto;background:linear-gradient(180deg,#f6efda,#efe6cd);
+    color:var(--ink);padding:30px 34px;border-radius:2px;font-size:16.5px;line-height:1.66;
+    box-shadow:0 16px 44px rgba(0,0,0,.4), inset 0 0 0 1px rgba(154,123,46,.25);
+  }
+  .finis .compare p{margin:0 0 14px}
+  .finis .compare p:last-child{margin:0}
+  .again{
+    display:inline-block;margin-top:30px;cursor:pointer;color:var(--gold-bright);
+    font-family:Futura,'Century Gothic',sans-serif;text-transform:lowercase;
+    letter-spacing:.3em;font-size:13px;background:transparent;border:0;border-bottom:1px solid var(--gold);
+    padding:6px 2px;
+  }
+  .again:hover{color:#fff;border-color:#fff}
+
+  footer{text-align:center;margin-top:40px}
+  footer a{font-style:italic;color:#8b96bd;text-decoration:none;font-size:13px;font-family:Georgia,serif;text-transform:lowercase}
+  footer a:hover{color:var(--gold-bright)}
+  @media(max-width:520px){
+    .wrap{padding:4vh 14px 12vh}
+    .page{padding:30px 22px 26px}
+    .prose{font-size:16px}
+  }
+</style>
+
+<div class="wrap" id="app"></div>
+<footer><a href="https://steffenhuck.github.io">steffen huck</a></footer>
+
+<script>
+"use strict";
+/* ------------------------------------------------------------------ *
+ *  THE ESCAPABLE CANON — Volume: The Great Gatsby
+ *  A game of chapters, after F. Scott Fitzgerald (Scribner, 1925).
+ * ------------------------------------------------------------------ */
+
+var state;
+function fresh(){ return { node:'start', flags:{}, marks:{}, divergedAt:null }; }
+
+/* helper context handed to prose/choice functions */
+function ctx(){
+  var f=state.flags, m=state.marks;
+  return {
+    f:f, m:m,
+    has:function(k){return !!f[k];},
+    mk:function(k){return !!m[k];},
+    GON:function(){return !!(f.GON_LUNCH && f.GON_OFFER);},
+    divergedAt:state.divergedAt
+  };
+}
+
+/* =========================  NODES  ========================= */
+var N = {};
+
+N.start = { title:true };
+
+/* ----- SPINE ----- */
+
+N.n1 = {
+  date:'West Egg — the spring of 1922',
+  text:function(c){ return `
+    <p>I came East that spring to learn the bond business, and rented a weather-beaten
+    bungalow at the tip of West Egg, squeezed between two huge places I could not afford —
+    on my right a raw imitation of some Hôtel de Ville in Normandy, forty acres of lawn,
+    the mansion of a Mr. Gatsby I had not yet met. Across the courtesy bay glittered the
+    white palaces of fashionable East Egg, where my second cousin Daisy Buchanan lived with
+    her husband Tom — a sturdy, arrogant man I had known a little at New Haven.</p>
+    <p>The telephone rang almost before I had unpacked. It was Daisy, her low voice running
+    up and down as if each word were an arrangement of notes never to be played again.
+    <span class="q">“Come over,”</span> she sang. <span class="q">“Tonight. I’ll fling you together with people, Nick.”</span></p>`;
+  },
+  choices:[
+    { t:`Say you’ll drive over to East Egg tonight.`, to:'n2' },
+    { t:`Plead the unpacking, and put the dinner off a day.`, to:'n2', marks:{COOL:1} }
+  ]
+};
+
+N.n2 = {
+  date:'East Egg — an evening in June',
+  text:function(c){
+    var open = c.mk('COOL')
+      ? `<p>A day late, I drove over to the Buchanans’ — a cheerful red-and-white Georgian
+         Colonial, its lawn running a quarter of a mile up from the beach.</p>`
+      : `<p>I drove over that evening to the Buchanans’ — a cheerful red-and-white Georgian
+         Colonial, its lawn running a quarter of a mile up from the beach.</p>`;
+    return open + `
+    <p>Tom met me on the porch in riding clothes, legs apart: a straw-haired man of thirty
+    with a hard mouth, two shining arrogant eyes, and a cruel, leverage-built body. Inside,
+    two young women in white lay buoyed on an enormous couch as though on an anchored balloon.
+    One was Daisy, my cousin — lovely, laughing, promising with her voice that there was no one
+    she so wanted to see. The other was Miss Jordan Baker, a slender, discontented girl who
+    balanced her chin as if on something apt to fall; I learned later she was a golf champion.</p>
+    <p>At dinner a telephone rang inside, and rang again, and Tom went in to it. Jordan hushed me
+    to listen. <span class="q">“Tom’s got some woman in New York,”</span> she murmured.
+    <span class="q">“She might have the decency not to telephone him at dinner time.”</span></p>`;
+  },
+  choices:[
+    { t:`Pretend, as the others do, that the telephone means nothing.`, to:'n3' },
+    { t:`Say aloud that someone ought to telephone the police.`, to:'n3', marks:{POLICE:1} }
+  ]
+};
+
+N.n3 = {
+  date:'East Egg — later that night',
+  text:function(c){ return `
+    <p>Daisy took me round the verandas to a wicker settee, her turbulent eyes moving out into
+    the velvet dusk. <span class="q">“We don’t know each other very well, Nick,”</span> she said
+    suddenly. <span class="q">“I’ve had a very bad time, and I’ve gotten pretty cynical about
+    everything.”</span> She told me what she had said when her little girl was born —
+    <span class="q">“I hope she’ll be a fool; that’s the best thing a girl can be in this world,
+    a beautiful little fool”</span> — and the instant her voice broke off I felt the basic
+    insincerity of it, as though the whole evening had been a trick to exact some contributory
+    emotion from me.</p>
+    <p>She was my cousin. She had a bruise on her little finger she blamed on Tom, half in play,
+    and a husband with a woman waiting on the far end of a telephone wire.</p>`;
+  },
+  choices:[
+    { t:`Keep to sedative questions about her little girl.`, to:'n4' },
+    { t:`Tell Daisy plainly what Jordan said — that Tom keeps a woman in New York.`,
+      to:'n4', set:{DAISY_KNOWS:1}, diverge:`on the dark veranda in June` }
+  ]
+};
+
+N.n4 = {
+  date:'West Egg — the same night',
+  text:function(c){ return `
+    <p>Home again, I saw my neighbour on his lawn — Gatsby himself, come out to determine what
+    share of the local heavens was his. He stretched his arms toward the dark water, trembling,
+    and far off across the bay burned a single green light, minute and far away, that might have
+    been the end of a dock.</p>`;
+  },
+  choices:[
+    { t:`Call a greeting across the lawn to the man at the water.`, to:'n5', marks:{HAILED:1} },
+    { t:`Leave him to the dark, and go in.`, to:'n5' }
+  ]
+};
+
+N.n5 = {
+  date:'The valley of ashes — late June',
+  text:function(c){
+    var open = c.mk('HAILED')
+      ? `<p>He gave no sign of hearing me, and vanished; I was alone again in the unquiet
+         darkness. Weeks later Tom Buchanan took me up to town on the train —</p>`
+      : `<p>Weeks later Tom Buchanan took me up to town on the train —</p>`;
+    return open + `
+    <p>and forced me off it, halfway, at the valley of ashes: a grey farm where ashes grow like
+    wheat into ridges and hills, under the enormous blue eyes of a faded oculist’s billboard,
+    Doctor T. J. Eckleburg, which brood over the dumping ground from a pair of yellow spectacles.
+    <span class="q">“I want you to meet my girl,”</span> Tom said, his determination bordering on
+    violence. At a shabby garage — <em>Repairs. George B. Wilson. Cars bought and sold</em> — he
+    summoned the proprietor’s wife: Myrtle Wilson, a thickish, smouldering woman in her middle
+    thirties who walked through her spiritless husband as if he were a ghost.
+    <span class="q">“Get on the next train,”</span> Tom told her.</p>`;
+  },
+  choices:[
+    { t:`Go on with Tom and his mistress to the city.`, to:'n6' },
+    { t:`Make your excuses at the garage, and ride the train on alone.`,
+      to:'n7', set:{skippedFlat:1}, diverge:`when you would not follow Tom to the flat` }
+  ]
+};
+
+N.n6 = {
+  date:'158th Street, New York — that Sunday',
+  text:function(c){ return `
+    <p>The apartment was small and crowded with tapestried furniture far too large for it, so
+    that to move was to stumble over scenes of ladies swinging in the gardens of Versailles.
+    Myrtle bought a wretched puppy from a street vendor <span class="q">“for the apartment”</span>
+    and changed into cream chiffon, growing louder and grander with the dress; her sister Catherine
+    and the awful photographer McKee came up, and the whisky went round. I got drunk for the second
+    time in my life, and the rooms turned hazy and shrill.</p>
+    <p>Late, standing face to face with Tom, Myrtle began to chant the one forbidden name —
+    <span class="q">“Daisy! Daisy! Daisy! I’ll say it whenever I want—”</span> Making a short deft
+    movement, Tom broke her nose with his open hand. Then bloody towels on the bathroom floor,
+    women scolding, a long broken wail; and I left with McKee, and much later found myself waiting
+    in the cold lower level of the station for the four o’clock train.</p>`;
+  },
+  choices:[
+    { t:`Pity Myrtle, and carry the evening home in silence.`, to:'n7' },
+    { t:`Resolve, drunk, to keep clear of Tom Buchanan’s affairs after this.`, to:'n7', marks:{RESOLVE:1} }
+  ]
+};
+
+N.n7 = {
+  date:'West Egg — the first Saturday of July',
+  text:function(c){
+    var flat = c.has('skippedFlat')
+      ? `Word of the valley of ashes reached me all the same — the gossip that Tom had struck
+         his mistress and broken her nose — but I had kept out of the room where it happened. `
+      : ``;
+    return `
+    <p>${flat}July came in on roadhouse roofs and new red petrol-pumps sitting in pools of light.
+    One Saturday morning a chauffeur in a uniform of robin’s-egg blue crossed my lawn with a
+    formal note: the honour would be entirely Gatsby’s, it said, if I would attend his
+    <span class="q">“little party”</span> that night.</p>
+    <p>The same post brought a letter from my father in the Middle West. The year he had agreed to
+    finance was half gone; the wholesale hardware business could use a steady young man; and a
+    certain girl I had half-promised nothing to still asked after me. Two envelopes on one table —
+    one summoning me deeper into the East, the other calling me home before the summer closed
+    over my head.</p>`;
+  },
+  choices:[
+    { t:`Dress in white flannels and go over to Gatsby’s party.`, to:'n8' },
+    { t:`Answer your father, and take the westbound train home to the Middle West.`,
+      to:'nMW1', diverge:`at the party’s threshold, when you chose home` }
+  ]
+};
+
+N.n8 = {
+  date:'Gatsby’s house — that night',
+  setpiece:true,
+  text:function(c){ return `
+    <p>There was music from my neighbour’s house through the summer nights. In his blue gardens
+    men and girls came and went like moths among the whisperings and the champagne and the stars.
+    I had been actually invited — most were not; they simply <em>went</em>, drawn out to Long Island
+    and somehow arriving at his door.</p>
+    <p>I found no host, only rumour: that Gatsby had killed a man once, that he had been a German spy
+    in the war. In the high Gothic library a stout, owl-eyed man marvelled drunkenly that the books
+    were real — <span class="q">“have pages and everything!”</span> — as though he had expected
+    durable cardboard. At a supper table a man about my own age smiled at me: one of those rare
+    smiles with a quality of eternal reassurance in it, that believed in you just as you would like
+    to believe in yourself. He had been in my division in France. Only when a butler called him away
+    did he say it, almost apologetically — <span class="q">“I’m Gatsby.”</span> I had been talking to
+    my host for an hour without knowing his face.</p>`;
+  },
+  choices:[
+    { t:`Let Gatsby’s smile do its work, and count yourself charmed.`, to:'n9' },
+    { t:`Keep your doubt about a man who feeds the rumours he means to kill.`, to:'n9', marks:{DOUBT:1} }
+  ]
+};
+
+N.n9 = {
+  date:'New York — midsummer',
+  text:function(c){ return `
+    <p>Through midsummer I worked in the white chasms of lower New York, lunched with clerks, and
+    took up again with Jordan Baker — clean, hard, jaunty, and incurably dishonest; at her first
+    big tournament she had moved her ball from a bad lie and lied about it, and it made no
+    difference to me. One dark evening, driving through the park, I drew her within the circle of
+    my arm. <span class="q">“I hate careless people,”</span> she said, leaning back.
+    <span class="q">“That’s why I like <em>you.</em>”</span></p>`;
+  },
+  choices:[
+    { t:`Keep your interior brakes on — there’s a half-promise back home to end first.`, to:'n10' },
+    { t:`Draw Jordan closer, and let yourself begin to love her.`,
+      to:'n10', set:{JORDAN:1}, diverge:`in midsummer, beside Jordan Baker` }
+  ]
+};
+
+N.n10 = {
+  date:'The road to town — late July',
+  text:function(c){ return `
+    <p>Late in July Gatsby’s gorgeous car called for me — cream-coloured, monstrous in length,
+    terraced with windshields that mirrored a dozen suns. On the way to town he broke his elegant
+    sentences to tell me his life, <span class="q">“so you won’t get a wrong idea of me.”</span>
+    He was the son of wealthy Middle-Western people, all dead now; educated at Oxford, a family
+    tradition — the phrase he hurried and half-choked on. He had lived like a young rajah in the
+    capitals of Europe, collecting rubies, hunting big game, trying to forget something very sad.</p>
+    <p>Then, seeing my incredulity, he produced the evidence: a genuine medal from little Montenegro,
+    <em>For Valour Extraordinary</em>, and a photograph of himself at Oxford with a cricket bat.
+    <span class="q">“I’m going to make a big request of you today,”</span> he said.
+    <span class="q">“Miss Baker will speak to you about it at tea.”</span></p>`;
+  },
+  choices:[
+    { t:`Believe Gatsby — the medal and the photograph are real enough.`, to:'n11', marks:{BELIEVE:1} },
+    { t:`Reserve judgement; the rajah leaks sawdust at every pore.`, to:'n11' }
+  ]
+};
+
+N.n11 = {
+  date:'A cellar on Forty-second Street — noon',
+  text:function(c){ return `
+    <p>In a well-fanned Forty-second Street cellar Gatsby introduced his friend Meyer Wolfshiem —
+    a small, flat-nosed gambler with fine growths of hair in either nostril and human molars for
+    cuff buttons; the man, Gatsby told me afterward, who fixed the 1919 World’s Series, playing
+    with the faith of fifty million people like a burglar blowing a safe. Over the hash Wolfshiem
+    took me for a business contact — <span class="q">“I understand you’re looking for a business
+    gonnegtion”</span> — and Gatsby hurried to correct him: <span class="q">“This isn’t the
+    man.”</span></p>
+    <p>The old gambler studied me all the same, his slow eyes travelling the room, and let the word
+    sit there on the tablecloth between the coffee cups.</p>`;
+  },
+  choices:[
+    { t:`Let the word “gonnegtion” pass; you want no part of it.`, to:'n12' },
+    { t:`Ask, idly, what a “gonnegtion” of that kind might be worth to a young bond-man.`,
+      to:'n12', set:{GON_LUNCH:1}, diverge:`at the cellar table on Forty-second Street` }
+  ]
+};
+
+N.n12 = {
+  date:'The Plaza tea-garden — that afternoon',
+  text:function(c){ return `
+    <p>That afternoon Jordan told me the rest, sitting very straight in the tea-garden of the Plaza.
+    In Louisville, in October 1917, she had seen the eighteen-year-old Daisy Fay in her white
+    roadster with a lieutenant who looked at her the way every girl wants to be looked at — Jay
+    Gatsby. Daisy married Tom Buchanan of Chicago instead, though the night before the wedding she
+    got drunk and wept over a letter no one ever read. She never quite came loose from that first
+    officer.</p>
+    <p>Gatsby had bought his mansion, given his parties, dispensed his starlight to casual moths,
+    for one reason: the green light burned on Daisy’s dock, just across the bay.
+    <span class="q">“He wants to know,”</span> Jordan said, <span class="q">“if you’ll invite Daisy
+    to your house some afternoon, and then let him come over.”</span> Five years, and a palace of
+    light, to arrange a cup of tea next door.</p>`;
+  },
+  choices:[
+    { t:`Agree to invite Daisy to tea, and say nothing to her of Gatsby.`, to:'n13' },
+    { t:`Refuse — you’ll not be the hinge of another man’s five-year scheme.`,
+      to:'nR1', diverge:`when you refused to arrange the tea` }
+  ]
+};
+
+/* refusal branch */
+N.nR1 = {
+  date:'West Egg — a night in August',
+  text:function(c){ return `
+    <p>I put Jordan off, and for that I paid with a visit. Gatsby came himself, across the two
+    lawns, and stood in my little parlour turning his hat, offering me — delicately, as a favour
+    between neighbours — a confidential <span class="q">“side line,”</span> a thing that need not
+    take much of my time and might bring a young bond-man <span class="q">“a nice bit of
+    money.”</span> It was so plainly payment for the tea that I could only cut him off. He waited,
+    hoping I would begin a conversation, and went unwillingly home. All night the green light
+    burned at the end of a dock I had refused to reach across.</p>`;
+  },
+  choices:[
+    { t:`Relent — arrange the tea after all; a small thing between neighbours.`, to:'n13' },
+    { t:`Hold firm, and let Jordan arrange the meeting herself if it must be done.`, to:'nR2' }
+  ]
+};
+
+N.nR2 = {
+  date:'West Egg — a little later',
+  text:function(c){ return `
+    <p>Jordan arranged the meeting without me; I heard of it only afterward, the way one hears of
+    weather in a town one has already left. Gatsby and Daisy had their rainy afternoon, their
+    shirts and their tears, and I was not in the room for any of it. What I did with the rest of the
+    summer depended, it turned out, on whom I had chosen to spend it beside.</p>`;
+  },
+  choices:[
+    { t:`Follow Jordan into her season — Southampton, the tournaments, the rotogravures.`,
+      to:'nJ1', show:function(c){return c.has('JORDAN');}, diverge:`when you followed Jordan out of the story` },
+    { t:`Let the whole business recede; go back to your bonds and your bachelor evenings.`,
+      to:'n15', set:{notMine:1} }
+  ]
+};
+
+N.n13 = {
+  date:'West Egg — a rainy afternoon in August',
+  text:function(c){ return `
+    <p>The day agreed upon poured rain. Gatsby sent a man to cut my grass and a whole greenhouse of
+    flowers; then arrived himself, pale and sleepless in a white flannel suit and gold tie, and
+    nearly fled before she came. When Daisy’s car came up the dripping drive he vanished — and
+    reappeared at my front door, hands plunged like weights in his pockets, glaring tragically into
+    my eyes.</p>
+    <p>Inside he leaned against the mantel in a strained counterfeit of ease until the defunct clock
+    tilted under his head and he caught it with trembling fingers. <span class="q">“We haven’t met
+    for many years,”</span> said Daisy. <span class="q">“Five years next November,”</span> he
+    answered, too quickly. I left them alone; and when I came back the rain had stopped and Gatsby
+    glowed, literally glowed, a new well-being radiating from him and filling the little room.</p>`;
+  },
+  choices:[
+    { t:`Cross to Gatsby’s house with them — he wants to show Daisy the rooms.`, to:'n14' },
+    { t:`Hang back; they scarcely know you are still in the room.`, to:'n14', marks:{HANGBACK:1} }
+  ]
+};
+
+N.n14 = {
+  date:'Gatsby’s house — the same afternoon',
+  setpiece:true,
+  text:function(c){ return `
+    <p>We crossed to his house, through Marie Antoinette music-rooms and period bedrooms, guests
+    seeming concealed behind every couch under orders to be silent until we passed. In his own
+    apartment he flung open cabinets and threw his shirts out before us, one by one — sheer linen,
+    thick silk, fine flannel, coral and apple-green and lavender with monograms of indian blue —
+    until the soft rich heap mounted high. Suddenly Daisy bent her head into the shirts and cried
+    stormily. <span class="q">“They’re such beautiful shirts,”</span> she sobbed.
+    <span class="q">“It makes me sad because I’ve never seen such beautiful shirts before.”</span></p>
+    <p>At the window he showed her the green light that burns all night on her dock — and I saw his
+    count of enchanted objects diminish by one, now that the light was again only a light. Later,
+    at the door, he returned uncertainly to that confidential business he had raised before, in case
+    I had reconsidered.</p>`;
+  },
+  choices:[
+    { t:`Decline the side line again; you mean to keep your hands clean.`, to:'n15' },
+    { t:`Tell Gatsby you might, after all, be interested in the side line.`,
+      to:'n15', set:{GON_OFFER:1}, diverge:`in Gatsby’s dressing-room, over the beautiful shirts` }
+  ]
+};
+
+N.n15 = {
+  date:'West Egg — August',
+  text:function(c){
+    var open = c.has('notMine')
+      ? `<p>Gatsby had dismissed every servant, Jordan told me, and replaced them with people of
+         Wolfshiem’s who would not gossip — Daisy came over quite often now, in the afternoons.</p>`
+      : `<p>Gatsby dismissed every servant in his house and replaced them with Wolfshiem’s people,
+         who never went into the village to be bribed. Daisy came over quite often now, in the
+         afternoons.</p>`;
+    return open + `
+    <p>The great house went dark; the music stopped as obscurely as it had begun. His whole career
+    as a giver of parties was quietly over, and only the two of them, and the drawn afternoons,
+    remained.</p>`;
+  },
+  choices:[
+    { t:`Run the errand up to Albany that Gatsby’s “side line” requires.`,
+      to:'nW1', show:function(c){return c.GON();}, diverge:`when you went outside on the sidewalk with Wolfshiem` },
+    { t:`Go over to the Buchanans’ on Sunday, as before.`, to:'n16' }
+  ]
+};
+
+N.n16 = {
+  date:'Gatsby’s house — mid-August',
+  text:function(c){ return `
+    <p>Tom came with Daisy to the next party, and his presence turned everything septic — he sniffed
+    <span class="q">“bootlegger”</span> and set out to investigate his host. Afterward Gatsby was
+    desolate: Daisy hadn’t liked it. He wanted nothing less than that she should go to Tom and say
+    <span class="q">“I never loved you,”</span> so that the two of them might marry from her house
+    in Louisville, <span class="q">“just as if it were five years ago.”</span></p>
+    <p>I ventured that you can’t repeat the past. <span class="q">“Can’t repeat the past?”</span> he
+    cried, incredulous. <span class="q">“Why of course you can!”</span> He looked around him wildly,
+    as if the past were lurking just here in the shadow of his house, an arm’s length out of reach.</p>`;
+  },
+  choices:[
+    { t:`Warn Gatsby, gently, that Daisy is a woman and not a grail.`, to:'n17' },
+    { t:`Say nothing; let the man keep his dream a while longer.`, to:'n17', marks:{SILENT16:1} }
+  ]
+};
+
+N.n17 = {
+  date:'The Buchanans’ house — the hottest day of the summer',
+  text:function(c){ return `
+    <p>On the broiling last day of summer they gathered at the Buchanans’ — Daisy and Jordan like
+    silver idols on a couch, weighed down against the singing fans; Tom prowling; a nurse bringing
+    in the small girl Daisy called an absolute little dream. In front of her husband Daisy told
+    Gatsby, with her eyes, that she loved him — and Tom saw it, and his mouth opened a little.</p>
+    <p>Out on the lawn Gatsby said he could say nothing in Tom’s house, and I tried to name what
+    troubled me in Daisy’s voice. <span class="q">“Her voice is full of money,”</span> he said
+    suddenly. That was it — the inexhaustible charm that rose and fell in it, the jingle of it, the
+    cymbals’ song of it. High in a white palace the king’s daughter, the golden girl.</p>`;
+  },
+  choices:[
+    { t:`Go along with Daisy’s sudden whim to drive into town.`, to:'n18' },
+    { t:`Try to talk them out of town; it is too hot for a reckoning.`, to:'n18', marks:{TALKDOWN:1} }
+  ]
+};
+
+N.n18 = {
+  date:'Wilson’s garage — that afternoon',
+  text:function(c){ return `
+    <p>Tom seized Gatsby’s cream car and made Gatsby drive his blue coupé, with Daisy. We stopped
+    for petrol at Wilson’s garage, in the valley of ashes, where the proprietor was sick and green
+    in the face: he had found out that his wife had a life apart from him, and meant to take her
+    West. And above, in a window, Myrtle Wilson watched the cars — her eyes wild not on Tom but on
+    Jordan, whom she took for Tom’s wife.</p>`;
+  },
+  choices:[
+    { t:`Ride on with Tom and Jordan, and say nothing of what you have seen.`, to:'n19' },
+    { t:`Note the sick man and the watching woman, and hold your peace.`, to:'n19' }
+  ]
+};
+
+N.n19 = {
+  date:'The Plaza Hotel — five o’clock',
+  setpiece:true,
+  text:function(c){ return `
+    <p>We took the parlour of a suite at the Plaza, stifling in the heat, and the thing came apart.
+    Tom sneered at <span class="q">“Mr. Nobody from Nowhere”</span> making love to his wife; Gatsby
+    said it straight — <span class="q">“Your wife doesn’t love you. She’s never loved you. She loves
+    me.”</span> He demanded that Daisy say she had never loved Tom. She tried —
+    <span class="q">“I never loved him”</span> — and then it broke in her:
+    <span class="q">“Oh, you want too much! I love you now — isn’t that enough? I did love him once,
+    but I loved you too.”</span></p>
+    <p>Tom, feeling the turn, went to work on the drugstores and the grain alcohol, and with every
+    word Daisy drew further into herself, back toward her husband. From the ballroom below,
+    Mendelssohn’s Wedding March came drifting up on the hot waves of air.</p>`;
+  },
+  choices:[
+    { t:`Keep out of it; this is not your reckoning to make.`, to:'n20' },
+    { t:`Put in the word you have held since June — that Tom’s woman is Myrtle Wilson, at the garage.`,
+      to:'nF1', show:function(c){return c.has('DAISY_KNOWS');},
+      diverge:`at the Plaza, with the word you had held since June` },
+    { t:`Try to steady Daisy — remind her Tom is no saint.`,
+      to:'n20', show:function(c){return !c.has('DAISY_KNOWS');}, set:{intervene_failed:1} }
+  ]
+};
+
+N.n20 = {
+  date:'The valley of ashes — dusk',
+  text:function(c){
+    var extra = c.has('intervene_failed')
+      ? ` Your half-said word had only made the room louder; Daisy had heard nothing in it she could
+          use, and clung the tighter to Tom.`
+      : ``;
+    return `
+    <p>Tom sent Daisy home with Gatsby in the cream car, magnanimous now that he had won.${extra}
+    We three followed in the blue coupé — and found the road at the valley of ashes clotted with
+    cars and a hushed, intent crowd. Myrtle Wilson had rushed out into the dusk waving her arms,
+    straight into the path of the passing cream car, and been struck down and killed. The car had
+    not stopped.</p>
+    <p>Tom, weeping with rage, believed Gatsby had been at the wheel. Only later did I learn the
+    truth of it — that Daisy was driving, and that Gatsby meant to take the blame. And so we drove
+    on toward home, and toward death, through the cooling twilight.</p>`;
+  },
+  choices:[
+    { t:`Ride home with the Buchanans, sick of the whole crowd.`, to:'n21' },
+    { t:`Keep to yourself what Gatsby half-confessed about the wheel.`, to:'n21' }
+  ]
+};
+
+N.n21 = {
+  date:'The Buchanans’ house — that night',
+  text:function(c){ return `
+    <p>At the Buchanans’ I found Gatsby standing in the shrubbery, keeping a vigil in case Tom turned
+    brutal — <span class="q">watching over nothing,</span> for Daisy had already gone in to her
+    husband. Through the pantry window I saw them at the kitchen table over cold fried chicken and
+    two bottles of ale, not happy and not unhappy, an unmistakable air of natural intimacy about
+    them, conspiring together.</p>
+    <p>Gatsby did not know it yet; he still believed she would telephone. And Tom, I felt sure, would
+    soon learn from poor Wilson whose car had killed Myrtle — and might say anything, to anyone,
+    about who had been driving it.</p>`;
+  },
+  choices:[
+    { t:`Ask Gatsby only whether Daisy was driving, and leave him to his vigil.`, to:'n22' },
+    { t:`Go in and tell Tom the truth — that Daisy, not Gatsby, was at the wheel.`,
+      to:'n22', set:{TRUTH:1}, diverge:`on the Buchanans’ porch, when you told Tom who was driving` },
+    { t:`Say nothing to anyone, and walk home down the dark drive.`, to:'n22', marks:{WALKAWAY:1} }
+  ]
+};
+
+N.n22 = {
+  date:'West Egg — toward dawn',
+  text:function(c){ return `
+    <p>Toward dawn I crossed to Gatsby’s and we hunted the great dusty rooms for cigarettes while he
+    told me at last the true story of himself — James Gatz of North Dakota, the shiftless farm
+    parents his imagination had never accepted, Dan Cody’s yacht dropping anchor on Lake Superior,
+    the boy of seventeen who invented Jay Gatsby and stayed faithful to the invention to the end.
+    He would not leave; he could not, until he knew what Daisy meant to do.</p>
+    <p>As I went, I called across the lawn the only compliment I ever gave him:
+    <span class="q">“They’re a rotten crowd. You’re worth the whole damn bunch put together.”</span>
+    His face broke into that radiant and understanding smile, as if we had been in cahoots on the
+    fact all along. His gorgeous pink rag of a suit made a bright spot of colour against the white
+    steps.</p>`;
+  },
+  choices:[
+    { t:`Say it, and hurry off to catch your train to the city.`, to:'n23' },
+    { t:`Press Gatsby once more to go to Atlantic City or Montreal, tonight.`, to:'n23', marks:{PRESS:1} },
+    { t:`Miss the train, and stay a while longer on his steps.`, to:'n23', marks:{STAYED:1} }
+  ]
+};
+
+N.n23 = {
+  date:'The office — noon',
+  text:function(c){
+    var open = c.mk('STAYED')
+      ? `<p>I reached the office late and useless, and by noon I had quarrelled emptily with Jordan
+         on the telephone and hung up not caring which of us rang off.</p>`
+      : `<p>By noon in the office I had quarrelled emptily with Jordan on the telephone and hung up
+         not caring which of us rang off.</p>`;
+    return open + `
+    <p>Then I tried Gatsby’s line — busy; an exasperated operator told me the wire was being kept
+    open for long distance from Detroit. I took out my timetable and drew a small circle around the
+    three-fifty train.</p>`;
+  },
+  choices:[
+    { t:`Circle the three-fifty and start back for West Egg.`, to:'n24' },
+    { t:`Finish listing the quotations first, then go to him.`, to:'n24', marks:{LATE:1} }
+  ]
+};
+
+N.n24 = {
+  date:'Gatsby’s pool — two o’clock',
+  text:function(c){ return `
+    <p>That afternoon Gatsby put on a bathing-suit he had not used all summer, and had the chauffeur
+    pump up a pneumatic mattress that had amused his guests. No telephone message came. He must have
+    felt he had lost the old warm world, and paid a high price for living too long with a single
+    dream. And through the amorphous, yellowing trees a fantastic, ashen figure came gliding toward
+    the pool.</p>`;
+  },
+  choices:[
+    { t:`Go down to the lawn and the water.`,
+      to:function(c){ return c.has('TRUTH') ? 'nDP1' : 'n25'; } },
+    { t:`Wait on the steps a moment, then follow him down.`,
+      to:function(c){ return c.has('TRUTH') ? 'nDP1' : 'n25'; } }
+  ]
+};
+
+/* ----- CANON ENDGAME: agency dies, prose floods back ----- */
+N.n25 = {
+  date:'Gatsby’s pool',
+  endgame:true, setpiece:true,
+  text:function(c){ return `
+    <p>The chauffeur — he was one of Wolfshiem’s protégés — heard the shots; afterwards he could only
+    say that he had not thought much about them. I drove from the station directly to the house, and
+    my rushing anxiously up the front steps was the first thing that alarmed anyone. With scarcely a
+    word said, four of us — the chauffeur, the butler, the gardener, and I — hurried down to the
+    pool.</p>
+    <p>There was a faint, barely perceptible movement of the water as the fresh flow from one end
+    urged its way toward the drain at the other. With little ripples that were hardly the shadows of
+    waves, the laden mattress moved irregularly down the pool. A small gust of wind that scarcely
+    corrugated the surface was enough to disturb its accidental course with its accidental burden.
+    The touch of a cluster of leaves revolved it slowly, tracing, like the leg of a transit, a thin
+    red circle in the water. It was after we started with Gatsby toward the house that the gardener
+    saw Wilson’s body a little way off in the grass — and the holocaust was complete.</p>`;
+  },
+  choices:[ { t:`(the chapter turns)`, to:'n26', bare:true } ]
+};
+
+N.n26 = {
+  date:'The house — the days after',
+  endgame:true, setpiece:true,
+  text:function(c){ return `
+    <p>After two years I remember the rest of that day, and that night and the next, only as an
+    endless drill of police and photographers and newspaper men in and out of Gatsby’s front door.
+    I found myself on Gatsby’s side, and alone. I telephoned, I wired, I begged people to come — and
+    no one came. Daisy and Tom had gone away that afternoon, and taken baggage, and left no address.
+    Wolfshiem wrote that he could not get mixed up in it. Klipspringer, who had lived for weeks in
+    the house, telephoned only about a pair of tennis shoes.</p>
+    <p>His father came, a solemn old man in a cheap ulster, his grief mixed with an awed pride in his
+    son’s great house, and showed me the boy’s old copy of <em>Hopalong Cassidy</em> with a
+    <em>schedule</em> penciled on the flyleaf — <span class="q">Rise from bed 6:00 a.m. … Study
+    needed inventions … Be better to parents.</span> A little before three the Lutheran minister
+    arrived, and we all began to look out the windows for other cars. Nobody came. Only, at the
+    cemetery in the drizzle, the owl-eyed man from the library splashed up over the soggy ground, took
+    off his glasses to wipe them, and said what there was to say.
+    <span class="q">“The poor son-of-a-bitch,”</span> he said.</p>`;
+  },
+  choices:[ { t:`(the account continues)`, to:'n27', bare:true } ]
+};
+
+N.n27 = {
+  date:'The beach — the last night',
+  endgame:true, setpiece:true,
+  text:function(c){ return `
+    <p>On my last night, with my trunk packed and my car sold to the grocer, I went over and looked
+    at that huge incoherent failure of a house once more, and erased an obscene word some boy had
+    scrawled on the white steps. Then I wandered down to the beach and sprawled on the sand.</p>
+    <p>Most of the big shore places were closed now, and there was hardly any light except the shadowy,
+    moving glow of a ferryboat across the Sound. As the moon rose higher the inessential houses began
+    to melt away until gradually I became aware of the old island here that flowered once for Dutch
+    sailors’ eyes — a fresh, green breast of the new world. And as I sat there brooding on the old,
+    unknown world, I thought of Gatsby’s wonder when he first picked out the green light at the end
+    of Daisy’s dock. He had come a long way to this blue lawn, and his dream must have seemed so close
+    that he could hardly fail to grasp it. He did not know that it was already behind him.</p>
+    <p>Gatsby believed in the green light, the orgiastic future that year by year recedes before us.
+    It eluded us then, but that’s no matter — tomorrow we will run faster, stretch out our arms
+    further… And one fine morning—</p>
+    <p>So we beat on, boats against the current, borne back ceaselessly into the past.</p>`;
+  },
+  choices:[ { t:`(finis)`, to:'END_BORNE', bare:true } ]
+};
+
+/* ----- THE DRAINED POOL (TRUTH) ----- */
+N.nDP1 = {
+  date:'Gatsby’s pool — two o’clock',
+  text:function(c){ return `
+    <p>The ashen figure came out of the trees with the revolver — and found no one it had been told
+    to find. For Tom, to shield his wife, had never given Wilson the name; the truth you carried onto
+    that porch had turned the barrel aside, and the poor mad husband was taken, weeping, before he
+    could fire. Gatsby lived.</p>
+    <p>But Daisy did not telephone. She and Tom went away that afternoon, baggage and all, and left no
+    address; and the gardener came, as he had meant to, and drained the pool against the falling
+    leaves. Gatsby stood beside the empty basin in his unused bathing-suit — a man who had paid too
+    high a price for living too long with a single dream, and found the dream had drowned in it before
+    ever he swam.</p>`;
+  },
+  choices:[
+    { t:`Stay with Gatsby by the drained pool a while, and then go West yourself.`, to:'END_DRAINED' }
+  ]
+};
+
+/* ----- CORRIDOR MW: the Middle West (documentation thins) ----- */
+N.nMW1 = {
+  date:'The westbound train — early July',
+  text:function(c){ return `
+    <p>I answered my father that same night, and took the westbound train before the summer could
+    close over my head. The valley of ashes went by on the wrong side of the car; Doctor Eckleburg’s
+    faded eyes slid past, brooding on someone else’s summer now. Somewhere behind me a chauffeur in
+    robin’s-egg blue was recrossing an empty lawn with a note that would not be answered.</p>`;
+  },
+  choices:[
+    { t:`Watch the ash-heaps go, and turn your face to the prairie.`, to:'nMW2' },
+    { t:`Post one line to Jordan Baker from the station: good-bye.`, to:'nMW2', marks:{JBYE:1} }
+  ]
+};
+
+N.nMW2 = {
+  date:'The Middle West — that autumn',
+  text:function(c){ return `
+    <p>My family have been prominent, well-to-do people in this Middle-Western city for three
+    generations; the Carraways are something of a clan. I went into the wholesale hardware business
+    my great-uncle founded — I am supposed to look like him, with reference to the hard-boiled
+    painting in the office — and learned the trade of nails and hinges and shipping weights. The
+    dwellings here are still called, through decades, by a family’s name. It was a warm, ordered,
+    slightly solemn life, and it fitted me like an old coat.</p>`;
+  },
+  choices:[
+    { t:`Take up the trade in earnest, and the family name with it.`, to:'nMW3' },
+    { t:`Court the girl who still asked after you.`, to:'nMW3', marks:{COURT:1} }
+  ]
+};
+
+N.nMW3 = {
+  date:'The Middle West — the following year',
+  text:function(c){
+    var g = c.mk('COURT')
+      ? `I married the girl who had asked after me — she plays tennis still, and a faint moustache
+         of perspiration appears on her upper lip when she serves, and I have long since stopped
+         minding it. `
+      : `There was a girl who played tennis, and a faint understanding, and it was tactfully allowed
+         to lapse, as such things do out here. `;
+    return `
+    <p>${g}Life went on in its single window — the office, the club, the returning trains at
+    Christmas with the real snow, our snow, beginning to stretch out beside them and twinkle against
+    the glass. I was a little solemn with the feel of the long winters, and, on the whole, content.
+    Of the East I had the newspapers, and they came late.</p>`;
+  },
+  choices:[
+    { t:`Let the East fade to a column of newsprint.`, to:'nMW4' },
+    { t:`Keep, for no reason, a clipping or two about Long Island.`, to:'nMW4', marks:{CLIP:1} }
+  ]
+};
+
+N.nMW4 = {
+  date:'The Middle West — months later, secondhand',
+  text:function(c){ return `
+    <p>Of that summer’s people I kept only what the papers carried, months late and much diminished.
+    There had been parties, it seemed, at a great house on West Egg — and then, at some point I could
+    not fix, the parties had simply stopped, and the house gone dark. A wealthy man out there was said
+    to give no more of them. The name meant nothing to me at the time, or nearly nothing; a bell rung
+    in another room.</p>`;
+  },
+  choices:[
+    { t:`Fold the paper and go in to dinner.`, to:'nMW5' }
+  ]
+};
+
+N.nMW5 = {
+  date:'The Middle West — September',
+  text:function(c){ return `
+    <p>They say a man was shot that September in a swimming-pool on Long Island, and another man
+    found dead in the grass beside it; the report was brief, and the name at the head of it I did not,
+    at first, connect with the neighbour I never called to across a June lawn.</p>
+    <p>Whatever the story was, it went on to its end without me. I had left it, and it did not
+    notice.</p>`;
+  },
+  choices:[
+    { t:`Let it lie, and stay home in the country of wide lawns and friendly trees.`, to:'END_MW' }
+  ]
+};
+
+/* ----- CORRIDOR W: the gonnegtion (gated GON) ----- */
+N.nW1 = {
+  date:'Broadway — late August',
+  text:function(c){ return `
+    <p>I left the Probity Trust the way a man steps off a lit porch into a dark garden — one evening I
+    simply did not go back. Wolfshiem received me in the poolroom at Winebrenner’s, remarking that he
+    liked a young man of fine breeding, the kind you could take home to your mother; then he set the
+    terms in a voice so soft I had to lean in to catch them. There was money in it, more than bonds,
+    and a rule: <span class="q">let everything alone</span> the moment a thing went wrong.</p>`;
+  },
+  choices:[
+    { t:`Take Wolfshiem’s terms, and the soft envelope with them.`, to:'nW2' },
+    { t:`Ask, once, what became of the last young man of fine breeding.`, to:'nW2', marks:{ASK:1} }
+  ]
+};
+
+N.nW2 = {
+  date:'The road to Albany — September',
+  text:function(c){ return `
+    <p>The first errand took me up to Albany with a locked grip I was told not to open and a name I was
+    told not to use. I did it well; I have a reserved, judgement-withholding face, and men gave me their
+    confidence in dark restaurants without my asking. A client’s trouble was smoothed; a signature
+    changed hands; I came back with the grip lighter and my pockets heavier, and no one the wiser.</p>`;
+  },
+  choices:[
+    { t:`Bank the money and wait for the next errand.`, to:'nW3' },
+    { t:`Buy yourself the one gold-coloured tie you had envied on Gatsby.`, to:'nW3', marks:{TIE:1} }
+  ]
+};
+
+N.nW3 = {
+  date:'A hick town upstate — the fall',
+  text:function(c){ return `
+    <p>By autumn I was running a quiet counter in a small town whose name I need not write here —
+    grain alcohol over one register, and, over another, bonds that were not quite what they said they
+    were. Walter Chase had done such work and gone to jail in New Jersey for a month over it; I told
+    myself I was cleverer than Walter. The town believed me a bond-man from the city, and in a sense
+    I was.</p>`;
+  },
+  choices:[
+    { t:`Hand the bonds across the counter, as arranged.`, to:'nW4' },
+    { t:`Keep, in a drawer, the numbers of the ones you have passed.`, to:'nW4', marks:{NUMBERS:1} }
+  ]
+};
+
+N.nW4 = {
+  date:'The counter — one grey morning',
+  text:function(c){ return `
+    <p>A circular came up from New York with the serial numbers on it — five minutes, they said
+    afterward, before the young man across the counter handed his bonds over. You never can tell, in
+    these hick towns. There was a squawk on a long-distance wire, and then the wire went dead; and I
+    understood, standing there, that Wolfshiem’s rule had already closed over me like water over a
+    dropped stone. <span class="q">Let everything alone.</span></p>`;
+  },
+  choices:[
+    { t:`Reach for your hat, and for the door.`, to:'nW5' }
+  ]
+};
+
+N.nW5 = {
+  date:'—— a docket, a date',
+  text:function(c){ return `
+    <p>Of the months that followed the record keeps little: a docket number, a bail that no soft
+    envelope arrived to meet, a pawn ticket for a gold-coloured tie. Wolfshiem, questioned, swore two
+    incompatible things under oath and was believed in neither. He had raised me up out of nothing, he
+    said; he had never met me in his life, he also said. Both, in their way, were true.</p>`;
+  },
+  choices:[
+    { t:`Answer to the name at the head of the docket.`, to:'END_GON' }
+  ]
+};
+
+/* ----- CORRIDOR J: bad drivers (gated JORDAN, from nR2) ----- */
+N.nJ1 = {
+  date:'Southampton — late summer',
+  text:function(c){ return `
+    <p>I went with Jordan instead — down to Southampton, into a world of house-parties where any
+    divergence from a code was thought simply impossible, which was the only kind of safety she could
+    endure. She wore her evening dresses like sports clothes; she leaned back jauntily within the
+    circle of my arm; and the whole careless, cool machinery of her set closed pleasantly around me.
+    Gatsby’s green light was somewhere behind us, on a dock we did not visit.</p>`;
+  },
+  choices:[
+    { t:`Take the season on its own smooth terms.`, to:'nJ2' },
+    { t:`Ask after Daisy, once, and let Jordan change the subject.`, to:'nJ2', marks:{ASKD:1} }
+  ]
+};
+
+N.nJ2 = {
+  date:'The circuit — autumn',
+  text:function(c){ return `
+    <p>Her name was in the rotogravures — the sporting life at Asheville and Hot Springs and Palm
+    Beach — and now, here and there, mine beside it. We moved on a plane where everyone was rich and
+    idle and lightly dishonest, and I found I had a gift for it: the reserved face, the withheld
+    judgement, the tactful blindness. Jordan liked me because I was careful. I was becoming careful in
+    new ways.</p>`;
+  },
+  choices:[
+    { t:`Let the circuit carry you both.`, to:'nJ3' },
+    { t:`Sign the hotel registers, once or twice, in a name not quite your own.`, to:'nJ3', marks:{REG:1} }
+  ]
+};
+
+N.nJ3 = {
+  date:'A notice in the papers — winter',
+  text:function(c){ return `
+    <p>We announced an engagement — or Jordan did, in the papers, which came to the same thing.
+    There were several men she could have married at a nod of her head, and she chose the one who
+    would not blame her deeply for anything. I told myself that dishonesty in a woman is a thing you
+    never blame deeply, and forgot, for long stretches, that I had once thought myself one of the few
+    honest people I knew.</p>`;
+  },
+  choices:[
+    { t:`Wear the engagement lightly, as she does.`, to:'nJ4' },
+    { t:`Wonder, at night, what the tangle back home ever came to.`, to:'nJ4', marks:{WOND:1} }
+  ]
+};
+
+N.nJ4 = {
+  date:'A tournament green — spring',
+  text:function(c){ return `
+    <p>At a tournament that spring there was a row that nearly reached the newspapers — a ball moved
+    from a bad lie in a semifinal round, a caddy who first spoke and then, quite suddenly, remembered
+    he might have been mistaken. I was near enough to have been the other witness. Jordan turned to me
+    with her cool, insolent, faintly pleading smile, and I understood exactly what was being asked.</p>`;
+  },
+  choices:[
+    { t:`Say you saw nothing on the green.`, to:'nJ5' },
+    { t:`Say nothing at all, which comes to the same thing.`, to:'nJ5', marks:{NOTHING:1} }
+  ]
+};
+
+N.nJ5 = {
+  date:'—— a house-party, the top down in the rain',
+  text:function(c){ return `
+    <p>The row died away, as such rows do. It was on a house-party like the one where it began that I
+    remembered our old conversation about driving — how she left a borrowed car out in the rain with
+    the top down, and lied about it; how she said it takes two to make an accident, and that she hoped
+    never to meet another driver as careless as herself.</p>`;
+  },
+  choices:[
+    { t:`Recall that you told her you liked careless people best.`, to:'nJ6' }
+  ]
+};
+
+N.nJ6 = {
+  date:'—— what became of it',
+  text:function(c){ return `
+    <p>Well — she met another bad driver, and so did I, and neither of us kept out of the other’s way.
+    We were two careless people; we smashed up nothing so dramatic as Tom and Daisy did, only the small
+    honest thing I had once called my secret pride. Somewhere back East a man kept a vigil in a garden,
+    watching over nothing; I never learned the end of it, and by then I was too incurious, and too
+    comfortable, to ask.</p>`;
+  },
+  choices:[
+    { t:`Stay in the car, and drive on with Jordan.`, to:'END_BAD' }
+  ]
+};
+
+/* ----- ROUTE F: the genre-flip (DAISY_KNOWS + Plaza) ----- */
+N.nF1 = {
+  date:'The Plaza Hotel — five o’clock',
+  text:function(c){ return `
+    <p>So I said it — quietly, into the stifling room — the thing I had carried since a dark veranda in
+    June: that the woman Tom kept was Myrtle Wilson, wife of the garage-man in the valley of ashes, the
+    very ashes we had all driven through that afternoon. Daisy’s head came up. She had known, of course,
+    in the wordless way wives know; but to hear it named, here, with Tom mid-sermon on the sanctity of
+    family life, undid something.</p>
+    <p>She did not crumble back toward him. She laughed instead — that low, thrilling laugh, the one
+    full of money — and turned the whole weight of it on her husband, who found his impassioned
+    gibberish about civilization suddenly ridiculous in a man with a mistress at a gas pump. The barrier
+    of the last civilization, it turned out, ran straight through his own house.</p>`;
+  },
+  choices:[
+    { t:`Stand by Daisy while the reckoning tips the other way.`, to:'nF2' },
+    { t:`Watch Gatsby’s face as the golden girl chooses, at last, to jump.`, to:'nF2', marks:{FACE:1} }
+  ]
+};
+
+N.nF2 = {
+  date:'The road home — dusk',
+  text:function(c){ return `
+    <p>There was no tandem drive of the doomed that dusk — no cream car sent home ahead with a nervous
+    woman at the wheel. Tom went back alone, diminished, to a house that was no longer quite his; and
+    Myrtle Wilson, unwatched-for on her dark road, was not run down, but lived. Her husband George, who
+    had meant all along to take her West <span class="q">whether she wanted to or not,</span> did exactly
+    that: they packed the little dog and the tissue-wrapped things and went, and the valley of ashes
+    kept only its billboard and its dust.</p>
+    <p>It is a strange thing to save two lives by naming an ugliness aloud, and I am not sure I did it
+    for kindness. But it was done, and could not be undone, and the summer bent the other way.</p>`;
+  },
+  choices:[
+    { t:`Follow the golden girl and her officer to wherever they mean to go.`, to:'nF3' }
+  ]
+};
+
+N.nF3 = {
+  date:'Louisville — one fine morning in October',
+  text:function(c){ return `
+    <p>They were married from Daisy’s own house in Louisville — quietly, this time, no hundred people in
+    four private cars, no pearls valued at three hundred and fifty thousand dollars, only the white
+    October light and the streets where their footsteps had once clicked together through the November
+    night. Gatsby wore no pink rag of a suit but a plain grey one, and did not once hurry the word
+    <span class="q">Oxford,</span> because no one at that wedding thought to ask.</p>
+    <p>The green light, when they came at last to a small porch of their own, was only a lamp a man
+    switches on for a woman who is already home. He had wanted the past; he got, instead, a Tuesday, and
+    then another. It is not the book Fitzgerald wrote. It is a lesser and a happier one, and somewhere
+    its author is frowning, and nobody on that bright lawn minds him in the least.</p>`;
+  },
+  choices:[
+    { t:`Leave them their fine morning, and go.`, to:'END_MORNING' }
+  ]
+};
+
+/* =========================  ENDINGS  ========================= */
+var ENDINGS = {
+  END_BORNE:{
+    name:'Borne Back',
+    verdict:`You watched on Fitzgerald’s schedule; the book you made is the book there was.`,
+    close:function(c){
+      if(!c.divergedAt){
+        return `<p>You did what Nick did, at every turning where it counted: you held your tongue on
+          the June veranda, kept out of it at the Plaza, and asked only whether she was driving. There
+          is nothing to set beside the author’s pages, because you and he wrote the same one — the same
+          green light, the same drained pool, the same current bearing everyone back into the past.</p>
+          <p>You never once made Fitzgerald look up from his desk. That is either the saddest way to
+          play this, or the truest; the two, here, are hard to tell apart.</p>`;
+      }
+      return `<p>Once you strayed — ${c.divergedAt} — and for a moment another book seemed possible.
+        But the summer had gravity, and only the one road down; it folded you quietly back onto it
+        before the pool, and the ending closed over your small divergence as water closes over a
+        mattress.</p>
+        <p>Where it mattered most you did what Nick did, and so you arrived where Nick arrived: at the
+        beating of boats against the current. The book you made is, after all, the book there was.</p>`;
+    }
+  },
+  END_MORNING:{
+    name:'One Fine Morning',
+    verdict:`Somewhere the author is frowning; nobody at the wedding minds.`,
+    close:function(c){
+      return `<p>The two paths parted on a dark veranda in June, when you told Daisy the one thing Nick
+        never dared — that her husband kept a woman at a garage in the valley of ashes. She carried it
+        like a card up her sleeve and, at the Plaza, played it; and the reckoning tipped away from
+        tragedy.</p>
+        <p>Fitzgerald drove his people toward death through the cooling twilight. You drove yours to a
+        quiet wedding in Louisville and left Myrtle Wilson alive to go West. It is a worse book than his,
+        and a kinder one, and you cannot have both.</p>`;
+    }
+  },
+  END_GON:{
+    name:'A Business Gonnegtion',
+    verdict:`You went outside on the sidewalk anyway.`,
+    close:function(c){
+      return `<p>You left Nick’s road twice — first at the cellar table on Forty-second Street, when you
+        asked what a gonnegtion was worth, and again over Gatsby’s beautiful shirts, when you said you
+        might be interested. After that the record thins to what the archive of such men keeps: a docket
+        number, a pawn ticket, and Wolfshiem swearing two incompatible things under oath.</p>
+        <p>Wolfshiem told the other Rosy, once, never to move outside a room where friends could protect
+        him. You went outside on the sidewalk anyway — and they shot you full of docket numbers and drove
+        away.</p>`;
+    }
+  },
+  END_MW:{
+    name:'The Middle West',
+    verdict:`You left the story; the story did not notice.`,
+    close:function(c){
+      return `<p>The paths parted at the very threshold of the first party, when you chose your father’s
+        letter over Gatsby’s note and rode the ash-heaps by the wrong window. Fitzgerald’s summer went on
+        without you — the shirts, the Plaza, the pool — and reached you only months late and secondhand,
+        a name in a Chicago paper you did not, at first, connect with anyone.</p>
+        <p>The book was written. You were simply not in it, and it never sent to ask where you had gone.</p>`;
+    }
+  },
+  END_BAD:{
+    name:'Bad Drivers',
+    verdict:`You met another bad driver, and stayed in the car.`,
+    close:function(c){
+      return `<p>You parted from Gatsby’s dream to follow Jordan Baker’s — Southampton, the tournaments,
+        the rotogravures, and a ball lifted quietly from a bad lie while you looked the other way.
+        Fitzgerald gave Nick one cardinal virtue, being one of the few honest people he had ever known,
+        and let him keep it. You traded yours for a cool, jaunty hand within the circle of your arm.</p>
+        <p>Two careless people; and it does, as she said, take two. You met another bad driver, and this
+        time you did not get out of the car.</p>`;
+    }
+  },
+  END_DRAINED:{
+    name:'The Drained Pool',
+    verdict:`Gatsby lived; the dream had already drowned.`,
+    close:function(c){
+      return `<p>You broke from Nick on the Buchanans’ porch, when you went in and told Tom the truth —
+        that Daisy, not Gatsby, had been at the wheel. Tom kept it, to shield his wife, and so the ashen
+        figure with the revolver went looking elsewhere, and was taken before he could fire.</p>
+        <p>Gatsby lived — to watch her leave no address, and to stand by a pool the gardener drained
+        against the coming leaves. You saved the man, and could not save the thing the man was for. The
+        dream had drowned in that water before ever he swam it.</p>`;
+    }
+  }
+};
+
+/* =========================  ENGINE  ========================= */
+var app = document.getElementById('app');
+
+function go(id){
+  var node = N[id];
+  state.node = id;
+  document.body.classList.toggle('endgame', !!(node && node.endgame));
+  window.scrollTo(0,0);
+  render(id);
+}
+
+function choose(ch){
+  if(ch.set){ for(var k in ch.set){ state.flags[k]=ch.set[k]; } }
+  if(ch.diverge && !state.divergedAt){ state.divergedAt = ch.diverge; }
+  state.marks = ch.marks ? Object.assign({}, ch.marks) : {};   /* one-node marks */
+  var dest = (typeof ch.to === 'function') ? ch.to(ctx()) : ch.to;
+  if(ENDINGS[dest]) return finis(dest);
+  go(dest);
+}
+
+function render(id){
+  var node = N[id];
+  if(id==='start') return titlePage();
+  var c = ctx();
+  var html = '<div class="page">';
+  html += '<div class="dateline">'+node.date+'</div>';
+  html += '<div class="prose">'+ node.text(c) +'</div>';
+  var visible = (node.choices||[]).filter(function(ch){ return !ch.show || ch.show(c); });
+  var bare = node.choices && node.choices[0] && node.choices[0].bare;
+  html += '<div class="choices'+(bare?' bare':'')+'">';
+  visible.forEach(function(ch,i){
+    html += '<button class="choice" data-i="'+node.choices.indexOf(ch)+'"><span class="lbl">'+ch.t+'</span></button>';
+  });
+  html += '</div></div>';
+  app.innerHTML = html;
+  Array.prototype.forEach.call(app.querySelectorAll('.choice'), function(btn){
+    btn.addEventListener('click', function(){ choose(node.choices[+btn.getAttribute('data-i')]); });
+  });
+}
+
+function titlePage(){
+  document.body.classList.remove('endgame');
+  app.innerHTML =
+    '<div class="title-page">'
+    + '<div class="series deco">The Escapable Canon</div>'
+    + '<div class="title-rule"></div>'
+    + '<h1 class="maintitle"><span class="the">The</span>Great Gatsby</h1>'
+    + '<div class="after">a game of chapters, after F. Scott Fitzgerald</div>'
+    + '<div class="credit">Charles Scribner’s Sons, 1925 · no translator</div>'
+    + '<div class="title-rule"></div>'
+    + '<div class="preface">'
+    +   '<p>What follows is the record of one summer on Long Island, kept by a man who was there and has'
+    +   ' been turning it over ever since. He has set it down once already, as it happened. Here he sets'
+    +   ' it down again — as it kept threatening to happen, had anyone acted a day sooner, or held his'
+    +   ' tongue a day longer.</p>'
+    +   '<p>The one true path runs straight to a pool and a green light and a current that bears everyone'
+    +   ' back into the past. Around it lie the summers Fitzgerald did not write. The dramatic question is'
+    +   ' the same in every volume of this series: <em>can you leave the path the author wrote?</em></p>'
+    +   '<p>The reader of a book follows. The reader of this book <span class="greenlight">chooses.</span></p>'
+    + '</div>'
+    + '<button class="begin deco" id="beginBtn">Begin</button>'
+    + '</div>';
+  document.getElementById('beginBtn').addEventListener('click', function(){ go('n1'); });
+}
+
+function finis(id){
+  var e = ENDINGS[id];
+  document.body.classList.remove('endgame');
+  window.scrollTo(0,0);
+  app.innerHTML =
+    '<div class="finis">'
+    + '<div class="mark deco">Finis</div>'
+    + '<div class="ename">'+e.name+'</div>'
+    + '<div class="verdict">'+e.verdict+'</div>'
+    + '<div class="compare">'+ e.close(ctx()) +'</div>'
+    + '<button class="again" id="againBtn">begin again</button>'
+    + '</div>';
+  document.getElementById('againBtn').addEventListener('click', function(){ state=fresh(); go('start'); });
+}
+
+/* ---- dev-time reachability check (silent unless broken) ---- */
+(function validate(){
+  try{
+    Object.keys(N).forEach(function(id){
+      var n=N[id]; if(!n.choices) return;
+      n.choices.forEach(function(ch){
+        if(typeof ch.to==='string' && !N[ch.to] && !ENDINGS[ch.to])
+          console.warn('Dangling target:', id, '->', ch.to);
+      });
+    });
+  }catch(e){}
+})();
+
+/* boot */
+state = fresh();
+go('start');
+</script>
