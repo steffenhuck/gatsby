@@ -31,18 +31,26 @@ of the book.
   the mechanism.
 - **Spine of roughly 30–40 nodes; playthrough of about an hour** — regardless of
   source length. Omission is licensed and unapologetic: whole plot-lines may fall,
-  major characters may shrink to a sentence. The fidelity metric counts the spine,
-  not the book.
+  major characters may shrink to a sentence. The closing comparison judges the
+  player against the spine as built, not against the book entire.
 - **Endings: 5 or 6.** Two slots are fixed: (a) the canon ending, rendered in the
   novel's own register and its own formal frame; (b) one genre-flip ending — for a
   tragedy, a deliberately kitschy happy exit written in the novel's own rhetoric
   turned to joy; for a comedy, one genuinely dark exit. The rest are in-between
   endings (survival in body but not spirit; redemption displaced onto a minor
   character; leaving the story such that the story does not notice).
-- **Fidelity metric.** Track distance from the canon trajectory; reveal it at the
-  end in one dry verdict line in the series rhetoric ("You died on Goethe's
-  schedule" / "You escaped the novel on the 16th of June"), plus the count of
-  canon nodes received and a list of where the player left the path.
+- **The closing comparison.** At the end, the frame-voice sets the player's story
+  beside the author's — in **prose, never as a score**. No counts, no tallies, no
+  percentages, no "you kept to N of M nodes," no list of divergences as bullet
+  items: a scoreboard invites optimization and implies that following the author
+  is a thing to be maximized, which is the opposite of the point. Instead, two to
+  four sentences in the frame-voice, written for this particular playthrough, that
+  name where the two paths parted and what each became — one dry verdict line in
+  the series rhetoric ("You died on Goethe's schedule"; "You left the story; the
+  story did not notice") followed by a short passage comparing the book that was
+  written with the book the player made. Where the player never diverged, say so
+  plainly. The comparison is the reward; it must read like the closing paragraph
+  of an edition, not like a results screen.
 
 ## Escape corridors (radical departures)
 
@@ -147,11 +155,11 @@ an imagined player who arrives knowing nothing:
   the novel's unit), author and translator credited, then the frame-voice's preface
   ending with a version of: *the reader of a book follows; the reader of this book
   chooses.*
-- FINIS block: ending name in small caps, one verdict line, fidelity accounting,
-  where-you-left-the-path list, "begin again."
+- FINIS block: ending name in small caps, one verdict line, the closing prose
+  comparison (see above — no scores, no lists), "begin again."
 - Single self-contained HTML file. **Visual design is native to the novel, not to
   the series.** The uniform elements are the grammar only — title formula, FINIS
-  block, verdict rhetoric, fidelity accounting. Everything visual (typography,
+  block, verdict rhetoric, the closing comparison. Everything visual (typography,
   colour, texture, layout, motion) must be built from the novel's own time, place,
   and genre temperature: an 18th-century epistolary novel gets foxed paper and a
   Fell face; a 1920s novel gets its own century's print culture; a thriller gets
